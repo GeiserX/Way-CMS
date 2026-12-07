@@ -58,6 +58,19 @@ The public website is on http://localhost:8080 and the CMS admin on http://local
 | [media-download](https://github.com/GeiserX/media-download) | Download all media files from any web page into a folder schema |
 | [n8n-nodes-way-cms](https://github.com/GeiserX/n8n-nodes-way-cms) (archived) | n8n community node for Way-CMS archived web content management |
 
+## Support this project
+
+**Disclosure.** The links below are affiliate links. The maintainer may earn a commission if you sign up or buy through them, at no extra cost to you.
+
+- [20% off your first Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
+- [$20 in starter credit on Railway](https://railway.com?referralCode=QfZlHJ).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard for passive-income apps. Earnings depend on your country, internet provider, and hardware. Its referral links also support the project.
+
+See the [GeiserX referral directory](https://geiserx.github.io/referrals/).
+
+A GitHub star helps others find the project. You can also support it through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser), or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](https://github.com/GeiserX/Way-CMS/blob/main/LICENSE)
