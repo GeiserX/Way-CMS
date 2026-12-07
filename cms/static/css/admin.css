@@ -1,10 +1,23 @@
 /* Admin Panel Styles */
 
 .admin-container {
+    flex: 1;
+    width: 100%;
     max-width: 1400px;
+    min-height: 0;
     margin: 0 auto;
     padding: 2rem;
-    min-height: calc(100vh - 80px);
+    overflow-y: auto;
+}
+
+.admin-footer {
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+    text-align: right;
+}
+
+.admin-footer a {
+    color: var(--text-secondary);
 }
 
 /* Tabs */
